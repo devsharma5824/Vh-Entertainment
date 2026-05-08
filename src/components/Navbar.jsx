@@ -19,7 +19,7 @@ const Navbar = () => {
     }
   });
 
-  // Helper to close menu
+  
   const closeMenu = () => setIsMobileMenuOpen(false);
 
   return (
