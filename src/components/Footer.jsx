@@ -30,9 +30,7 @@ const Footer = () => {
                   <img src={logo} alt="logo" className="w-15" />
                 </span>
               </div>
-              <span className="text-[10px] tracking-[0.2em] text-gray-400 uppercase group-hover:text-white transition-colors duration-300">
-                Entertainment
-              </span>
+              
             </Link>
             <p className="text-gray-400 text-sm leading-relaxed font-serif">
               Crafting visual narratives that resonate. We are the architects of

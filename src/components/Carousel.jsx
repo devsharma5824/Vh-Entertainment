@@ -13,27 +13,27 @@ const DATA = [
   {
     title: "MYSTERY ROAD ORIGIN",
     subtitle: "DRAMA SERIES",
-    image: carouselImg3,
+    image: carouselImg,
   },
   {
     title: "TRUE COLOURS",
     subtitle: "4 PART DRAMA SERIES",
-    image: carouselImg4,
+    image: carouselImg,
   },
   {
     title: "THE DROVER’S WIFE",
     subtitle: "FEATURE FILM",
-    image: carouselImg6,
+    image: carouselImg,
   },
   {
     title: "MYSTERY ROAD",
     subtitle: "TV SERIES",
-    image: carouselImg5,
+    image: carouselImg,
   },
   {
     title: "SWEET COUNTRY",
     subtitle: "FEATURE FILM",
-    image: carouselImg2,
+    image: carouselImg,
   },
   {
     title: "TOTAL CONTROL",
