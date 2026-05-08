@@ -9,7 +9,6 @@ const Navbar = () => {
   const [isHidden, setIsHidden] = useState(false);
   const { scrollY } = useScroll();
 
-  // "Smart Scroll" Logic
   useMotionValueEvent(scrollY, "change", (latest) => {
     const previous = scrollY.getPrevious();
 
@@ -34,7 +33,7 @@ const Navbar = () => {
         transition={{ duration: 0.35, ease: "easeInOut" }}
         className="w-screen fixed top-0 z-50 bg-black text-white"
       >
-        <nav className="relative max-w-[85%] mx-auto flex items-center justify-between px-6 py-6 md:px-12">
+        <nav className="relative max-w-[85%] mx-auto flex items-center justify-between py-6 ">
           {/* --- 1. LOGO --- */}
           <motion.div
             initial={{ x: -100, opacity: 0 }}
@@ -43,18 +42,17 @@ const Navbar = () => {
             className="flex flex-col leading-none cursor-pointer"
           >
             <Link to={"/"}>
-              <div className="text-3xl font-bold tracking-wider ">
-                <img
-                  fetchPriority="high"
-                  loading="eager"
-                  src={logo}
-                  alt="V&H-Logo"
-                  className="w-15"
-                />
+              <div className="text-3xl flex flex-col justify-center align-center font-bold tracking-wider ">
+                <span>
+                  <img
+                    fetchPriority="high"
+                    loading="eager"
+                    src={logo}
+                    alt="V&H-Logo"
+                    className="w-15"
+                  />
+                </span>
               </div>
-              <span className="hidden md:block text-[10px] tracking-[0.2em] text-gray-300 uppercase group-hover:text-white transition-colors">
-                Entertainment
-              </span>
             </Link>
           </motion.div>
 
@@ -96,36 +94,6 @@ const Navbar = () => {
               >
                 Careers
               </Link>
-            </li>
-
-            {/* DROPDOWN */}
-            <li className="relative group h-full py-2">
-              <span
-                className={` duration-300 cursor-pointer flex items-center gap-1 text-md font-semibold tracking-wide transition-colors hover:text-neutral-500`}
-              >
-                More
-                <ChevronDown
-                  size={14}
-                  className="transition-transform duration-300 group-hover:rotate-180"
-                />
-              </span>
-              <div className="absolute left-0 top-full pt-4 w-64 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform translate-y-4 group-hover:translate-y-0">
-                <div className="bg-black/95 backdrop-blur-xl border border-white/20 rounded-xl shadow-[0_0_30px_rgba(0,0,0,0.8)] overflow-hidden flex flex-col p-2">
-                  {["Privacy Policy"].map((item, index) => (
-                    <Link
-                      key={index}
-                      to={"/"}
-                      className={`px-4 py-3 text-md font-medium text-gray-300 hover:bg-white/10 rounded-lg transition-all flex items-center justify-between group/item`}
-                    >
-                      {item}
-                      <ChevronDown
-                        size={16}
-                        className="opacity-0 -translate-x-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 transition-all text-[#fff] -rotate-90"
-                      />
-                    </Link>
-                  ))}
-                </div>
-              </div>
             </li>
           </motion.ul>
 
